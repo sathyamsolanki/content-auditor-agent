@@ -1,0 +1,1059 @@
+[
+  {
+    "index": 1,
+    "document_id": "06ec9e10e610797b49c6d7f47f0f15c5",
+    "file_name": "Intro to Customer Match.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Intro to Customer Match.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 2,
+    "document_id": "08ee1942c8661460f06a379c061ce2f6",
+    "file_name": "Integrating Google Ads with Firebase.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Integrating Google Ads with Firebase.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 3,
+    "document_id": "093be7f8befff549660b3fedbdbd48ca",
+    "file_name": "General Privacy Best Practices.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/General Privacy Best Practices.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 4,
+    "document_id": "09c46378210d6d54b8da945bbc92ce17",
+    "file_name": "Instant Reserve.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Instant Reserve.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 5,
+    "document_id": "0c1bed43ea4d4e957a837b5173aea2e1",
+    "file_name": "Tech Solution_ Measure user activity with recommended events in Google Analytics.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Tech Solution_ Measure user activity with recommended events in Google Analytics.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 6,
+    "document_id": "0d29a8916b03e4681ef39830892a1696",
+    "file_name": "Full Funnel YouTube Formats Playbook.pdf",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Full Funnel YouTube Formats Playbook.pdf",
+    "mime_type": "application/pdf"
+  },
+  {
+    "index": 7,
+    "document_id": "0dd135907e01b865a915fa31b93af963",
+    "file_name": "Module II_ Smart Bidding.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Module II_ Smart Bidding.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 8,
+    "document_id": "12883b4a1c4e03c04521fe0c41cfe588",
+    "file_name": "Multiplying your Creative with Google\u2019s AI Powered Video.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Multiplying your Creative with Google\u2019s AI Powered Video.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 9,
+    "document_id": "15b29d87095f66e20db1fe1192800c93",
+    "file_name": "Case Study - My11 + Ajio.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Case Study - My11 + Ajio.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 10,
+    "document_id": "16f083364874d3ec5d2cd050e3855135",
+    "file_name": "BLS, Search Lift, A_B Experiments, Conversion Lift.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/BLS, Search Lift, A_B Experiments, Conversion Lift.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 11,
+    "document_id": "1db38c961ba01497f3e7ab30fd4c4ada",
+    "file_name": "Audience Spotlight - How this solution works_.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Audience Spotlight - How this solution works_.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 12,
+    "document_id": "1e1d34dfd99ac5e881076213fa704ffe",
+    "file_name": "Module II_ Lead Generation.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Module II_ Lead Generation.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 13,
+    "document_id": "1e259fd23d8870e16b95fd77470f1488",
+    "file_name": "What insights and actions you can get from BOM360.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/What insights and actions you can get from BOM360.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 14,
+    "document_id": "1f973892b0a1dab41edaa365e9f2f654",
+    "file_name": "CPH Masthead.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/CPH Masthead.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 15,
+    "document_id": "23a1f7dcc471e15b879d5b7fedbe85a4",
+    "file_name": "AI for search.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/AI for search.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 16,
+    "document_id": "24975483efda82aff3b3be5b06292ac9",
+    "file_name": "Module II_ Google Retail Partnerships.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Module II_ Google Retail Partnerships.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 17,
+    "document_id": "254d5721addea49b5d22a12e0c3435f8",
+    "file_name": "DV360 Hierarchy.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/DV360 Hierarchy.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 18,
+    "document_id": "274105a7c552241503726214ae48ef9f",
+    "file_name": "Marketing Mix Models.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Marketing Mix Models.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 19,
+    "document_id": "28662c7c4126de46c3d2ce3981e8ac2c",
+    "file_name": "Leverage Audience Triggers to Target High Value Customers.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Leverage Audience Triggers to Target High Value Customers.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 20,
+    "document_id": "2abfb8e9b1c62a942f432c1a0bbb965b",
+    "file_name": "Product_ eCommerce Data Reporting.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Product_ eCommerce Data Reporting.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 21,
+    "document_id": "2c467160fa6c25dfbce22142bc1a6227",
+    "file_name": "DV360's Unmatched Inventory Access.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/DV360's Unmatched Inventory Access.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 22,
+    "document_id": "2fe7154d3c4319c33d6e3248e97cd9bd",
+    "file_name": "Programmatic 101 & Intro to DV360.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Programmatic 101 & Intro to DV360.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 23,
+    "document_id": "32e2d8f43748dabfdb21bf1b86ee5275",
+    "file_name": "Data Integration Methodologies for Google Ads.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Data Integration Methodologies for Google Ads.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 24,
+    "document_id": "34180e0d54a098b04e60e80924dfaba2",
+    "file_name": "Reach Planner Introduction.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Reach Planner Introduction.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 25,
+    "document_id": "343d3defac6805915af7a24d850c19b9",
+    "file_name": "Implementing Server to Server Events Using GA4 Measurement Protocol.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Implementing Server to Server Events Using GA4 Measurement Protocol.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 26,
+    "document_id": "36818927f18d53120803e97b04f140a7",
+    "file_name": "YouTube Reach Curve.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/YouTube Reach Curve.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 27,
+    "document_id": "3780a4cdb04a0b63b9704153f260a9b7",
+    "file_name": "Media Use Case_ Introduction to Predictive Audiences.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Media Use Case_ Introduction to Predictive Audiences.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 28,
+    "document_id": "38322fc748af1c7b62d2bbe362606ed4",
+    "file_name": "Reach Planner Demo.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Reach Planner Demo.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 29,
+    "document_id": "3a2631b8fe17a4139aea184db0fe822c",
+    "file_name": "Tech Solution_ Custom Dimensions and Metrics in Google Analytics.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Tech Solution_ Custom Dimensions and Metrics in Google Analytics.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 30,
+    "document_id": "3ab533b883979ce85391f590d106ca36",
+    "file_name": "Media Use Case_ Intro to Google Analytics 4 Audiences.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Media Use Case_ Intro to Google Analytics 4 Audiences.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 31,
+    "document_id": "3def2c1c4ab03fb7bfe9f5836ca37aeb",
+    "file_name": "How ADH-M help MarketersTo.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/How ADH-M help MarketersTo.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 32,
+    "document_id": "4017f2389ef1368a37a215390a1de044",
+    "file_name": "What insights and actions you can get from Brandformance.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/What insights and actions you can get from Brandformance.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 33,
+    "document_id": "404694c34c37ea7bd2445e50c9099313",
+    "file_name": "Product_ GA4 Account Structure.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Product_ GA4 Account Structure.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 34,
+    "document_id": "404b709412c9755b1e291ed2180cbdf2",
+    "file_name": "Module II_ Conversion Lift.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Module II_ Conversion Lift.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 35,
+    "document_id": "418e912f2ceca7d4ee73187699ad1a80",
+    "file_name": "Introducing Demand Gen Campaigns.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Introducing Demand Gen Campaigns.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 36,
+    "document_id": "4260c96cd93c8b8106799105e41bf433",
+    "file_name": "Building for Attention on YouTube.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/test/Building for Attention on YouTube.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 37,
+    "document_id": "42f41199f1953156f1a0bb0fd9397170",
+    "file_name": "Multiplying your Connections with Google\u2019s AI Powered Video.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Multiplying your Connections with Google\u2019s AI Powered Video.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 38,
+    "document_id": "4350cc00ef70a6c2907eb4a813becd21",
+    "file_name": "Product_ Deep Dive on User Analysis.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Product_ Deep Dive on User Analysis.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 39,
+    "document_id": "435cb2ea3bab32b8b755c93daea0849a",
+    "file_name": "Foundations for Durable Ads Performance.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Foundations for Durable Ads Performance.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 40,
+    "document_id": "453ecec6f74f947f07568f0ae6d5ef0a",
+    "file_name": "IVT & Brand Safety.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/IVT & Brand Safety.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 41,
+    "document_id": "4564cb9fbba6a54580c3c66e8999ca20",
+    "file_name": "Media Use Case_ How to import conversions to Google Ads.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Media Use Case_ How to import conversions to Google Ads.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 42,
+    "document_id": "473aaff337c80120884f5e023c0443d2",
+    "file_name": "Creative Module.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Creative Module.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 43,
+    "document_id": "4854fc36192b6d2f73ed748fb961b6ae",
+    "file_name": "What is App Deep Linking - Getting Started with Web to App Connect.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/What is App Deep Linking - Getting Started with Web to App Connect.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 44,
+    "document_id": "4c891d9d194f697a0aca14322177c077",
+    "file_name": "Audience Planning in Audience Analysis Module.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Audience Planning in Audience Analysis Module.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 45,
+    "document_id": "4ddd2bc23197e107320123d29d7e318c",
+    "file_name": "Changing Digital Landscape.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Changing Digital Landscape.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 46,
+    "document_id": "51ad7e23f32dbfcf3f4c596ae5f73bcf",
+    "file_name": "Enhanced Conversions for Web.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Enhanced Conversions for Web.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 47,
+    "document_id": "53ac8f409d7c0fcfc39aa1c5ebd1e47a",
+    "file_name": "Media Use Case_ GA4 Conversion & Audience Bidding.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Media Use Case_ GA4 Conversion & Audience Bidding.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 48,
+    "document_id": "545831cde4696c93125aae593325f637",
+    "file_name": "Tech Solution_ Web_App Datastream Setup.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Tech Solution_ Web_App Datastream Setup.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 49,
+    "document_id": "5c4b003ccc6604b47f486e7d84078667",
+    "file_name": "YouTube Formats.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/YouTube Formats.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 50,
+    "document_id": "5dcfe96344b3d1999e00e8d654bbc0ae",
+    "file_name": "Tech Solution_ Product integrations.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Tech Solution_ Product integrations.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 51,
+    "document_id": "5de0fe50bbcf8590d238d167cc93d4a9",
+    "file_name": "Tech Solution_ Setting up the Google Analytics 4 Property with gtag.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Tech Solution_ Setting up the Google Analytics 4 Property with gtag.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 52,
+    "document_id": "62546f3fe559d9472743527b63251764",
+    "file_name": "What is BOM360 and how does it help marketers.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/What is BOM360 and how does it help marketers.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 53,
+    "document_id": "63a2c7f37036a708194ceda172b4a38d",
+    "file_name": "Advertiser Owned Content Opportunities On YouTube.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Advertiser Owned Content Opportunities On YouTube.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 54,
+    "document_id": "64c8312b05f16f53759b429f3974278f",
+    "file_name": "Connected TV.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Connected TV.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 55,
+    "document_id": "64f50cacaf22f2db22d019de27cad8e4",
+    "file_name": "Leveraging PMax, Demand Gen and Insights Finder.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Leveraging PMax, Demand Gen and Insights Finder.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 56,
+    "document_id": "6a08ceacdbcb45c5aa98bf89f09481ad",
+    "file_name": "Product_ Acquisition Reports Walkthrough.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Product_ Acquisition Reports Walkthrough.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 57,
+    "document_id": "6d418c5e816718d87aa04289f785828d",
+    "file_name": "DV360 Reporting.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/DV360 Reporting.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 58,
+    "document_id": "6de9cb4d5555f113fa943e6edfab5b07",
+    "file_name": "Geo Unlock.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Geo Unlock.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 59,
+    "document_id": "6e2cf9bee6244e0a1b0fde9198fdcf7f",
+    "file_name": "YouTube Multimedia Planning.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/YouTube Multimedia Planning.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 60,
+    "document_id": "6eb0dfe7f27d94b01590bdcee33b73f2",
+    "file_name": "Demand Gen 101.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Demand Gen 101.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 61,
+    "document_id": "6ee8dc52a26b14d2197321ef7b6e0a17",
+    "file_name": "What insights and actions you can get from Audience Spotlight.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/What insights and actions you can get from Audience Spotlight.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 62,
+    "document_id": "6f9d353e2800f802b6886f712c0d2dc7",
+    "file_name": "ADH Commercialisation Strategy.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/ADH Commercialisation Strategy.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 63,
+    "document_id": "7080f39870881e9cfc4956a64dca6eb0",
+    "file_name": "Brandometer360-How this solution works_.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Brandometer360-How this solution works_.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 64,
+    "document_id": "72c0401aae75e3302c71477de584782f",
+    "file_name": "Shorts Flip Video and Shorts Maker.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Shorts Flip Video and Shorts Maker.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 65,
+    "document_id": "75082700d768df28a422ca7a019b3047",
+    "file_name": "Product_ Why GA4_.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Product_ Why GA4_.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 66,
+    "document_id": "7659fc3a07fabf8ad563313fe0ff812e",
+    "file_name": "Module II_ GMC Feed Integration.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Module II_ GMC Feed Integration.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 67,
+    "document_id": "76cb7f07e89c40895ac5b9ff70d2fc95",
+    "file_name": "Module II_ App Marketing.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Module II_ App Marketing.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 68,
+    "document_id": "7a12b7cb3aba047a12fbe5e2e0489774",
+    "file_name": "Product_ Getting started with the Google Analytics 4 Property.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Product_ Getting started with the Google Analytics 4 Property.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 69,
+    "document_id": "7a1d9de0e8b72f8204b72079447fea89",
+    "file_name": "Setup On Device Conversion Measurement.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Setup On Device Conversion Measurement.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 70,
+    "document_id": "800fe1a8a8dfb4f9091dc4bc5eac8b81",
+    "file_name": "Google Tag Manager implementation for enhanced conversions for web.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Google Tag Manager implementation for enhanced conversions for web.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 71,
+    "document_id": "8367654aa40942da9bd60cb0abebd3a2",
+    "file_name": "Demand Gen Best Practices - Budget Setting.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Demand Gen Best Practices - Budget Setting.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 72,
+    "document_id": "84383c022249f19d3d45ecc88f92c8df",
+    "file_name": "Building for Attention on YouTube.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Building for Attention on YouTube.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 73,
+    "document_id": "849f8015a862fca496298c6ac640e019",
+    "file_name": "Organic Impact.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Organic Impact.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 74,
+    "document_id": "84a6a69b6f5cc2dab4586447f160bc20",
+    "file_name": "Managed Data Triggers Demonstration.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Managed Data Triggers Demonstration.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 75,
+    "document_id": "87c0d7bb64a5804dc2ac4e49534ca504",
+    "file_name": "Product GA4 Data Troubleshooting.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Product GA4 Data Troubleshooting.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 76,
+    "document_id": "8aeb971d38192161798b91789c8047c0",
+    "file_name": "Product_ Google Analytics 4 UI Walkthrough.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Product_ Google Analytics 4 UI Walkthrough.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 77,
+    "document_id": "8bc26dbfae38fba01df158caa6fc8bdf",
+    "file_name": "Customer Match Best Practices.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Customer Match Best Practices.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 78,
+    "document_id": "8c050f80be39256ce4427c3481042fb4",
+    "file_name": "Demand Gen Best Practices - Campaign Structure.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Demand Gen Best Practices - Campaign Structure.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 79,
+    "document_id": "8d4a8071c1ff945c1c77f767c3f5f1d4",
+    "file_name": "DV360 Optimization use cases.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/DV360 Optimization use cases.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 80,
+    "document_id": "8eec6b90dea069f9f651cb3632b70aee",
+    "file_name": "How do we keep Enhanced Conversions data secure_.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/How do we keep Enhanced Conversions data secure_.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 81,
+    "document_id": "919766270de1e696e91bb079c8ef3d97",
+    "file_name": "Digital First Planning.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Digital First Planning.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 82,
+    "document_id": "927ebe932eda67bcb8d902955cf54768",
+    "file_name": "Insights Page.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Insights Page.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 83,
+    "document_id": "946c714dfe927b7f36005ebc39da2996",
+    "file_name": "Module II_ Commerce & Retail.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Module II_ Commerce & Retail.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 84,
+    "document_id": "9534e75923d0b0c0f4e1531552a77f60",
+    "file_name": "Media Use Case_ Step by Step Process to Migrate Bidding to GA4 in Google Ads.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Media Use Case_ Step by Step Process to Migrate Bidding to GA4 in Google Ads.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 85,
+    "document_id": "95e6431e5d71ee1bc7ee18383aa51ca0",
+    "file_name": "Performance Planner.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Performance Planner.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 86,
+    "document_id": "98fb280f280c6518f4a56703fddb9d70",
+    "file_name": "Data Automation - Tentacles.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Data Automation - Tentacles.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 87,
+    "document_id": "9ad02f06448857c1233e781800d8ebb6",
+    "file_name": "Tech Solution_ Custom Events Setup.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Tech Solution_ Custom Events Setup.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 88,
+    "document_id": "9d7ed6517550a5b33a3e3dc5743758cf",
+    "file_name": "Tech Solution_ Setting up the GA4 Property with Google Tag Manager.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Tech Solution_ Setting up the GA4 Property with Google Tag Manager.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 89,
+    "document_id": "9ddcc0cf5551040c6e94c6b2f31a5210",
+    "file_name": "DV360 Autobidding (incl. custom bidding) & Use Cases.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/DV360 Autobidding (incl. custom bidding) & Use Cases.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 90,
+    "document_id": "a0e96bbb6385d4b2eb52169d8b552005",
+    "file_name": "Performance Planner (Demo).txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Performance Planner (Demo).txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 91,
+    "document_id": "a22bb75db0f7e67aa77ffde38ec1a496",
+    "file_name": "YouTube Search Across the Funnel.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/YouTube Search Across the Funnel.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 92,
+    "document_id": "a431cc0206c2d454c30d89310f39b5dd",
+    "file_name": "UX Updates, Template Gallery & New Inventories.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/UX Updates, Template Gallery & New Inventories.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 93,
+    "document_id": "a827add57a6df1d87ff430cc10f6c0c3",
+    "file_name": "Media Use Case_ GA4 Audience Activation Playbook for Partners.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Media Use Case_ GA4 Audience Activation Playbook for Partners.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 94,
+    "document_id": "abaa8d639f6762d0924bbbbeb5ab1ec8",
+    "file_name": "Bespoke Consults for Creative Development.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Bespoke Consults for Creative Development.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 95,
+    "document_id": "adf940c72a419dd28c1f491af42d3924",
+    "file_name": "Case Study - Vi + Colgate.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Case Study - Vi + Colgate.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 96,
+    "document_id": "ae591e7389fcde9d63baea5dffe7b7d9",
+    "file_name": "Optimization Score.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Optimization Score.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 97,
+    "document_id": "ae85fbf6f6989e154ba284ccbf23e394",
+    "file_name": "Video Experiments.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Video Experiments.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 98,
+    "document_id": "ae8ecadca636fb36992b75daf9bc5846",
+    "file_name": "Multiplying your Confidence with Google\u2019s AI Powered Video.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Multiplying your Confidence with Google\u2019s AI Powered Video.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 99,
+    "document_id": "af36149f842020ee2f0686d28e59c0f9",
+    "file_name": "IFFTA Training.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/IFFTA Training.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 100,
+    "document_id": "afc6ae4375c0693bca2064c505daa3b3",
+    "file_name": "Tech Solution_ Whiteboarding & Getting Started in GA4.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Tech Solution_ Whiteboarding & Getting Started in GA4.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 101,
+    "document_id": "b02b455af78a63571c2497e56a10705c",
+    "file_name": "Demand Gen Best Practices - Bidding Strategy.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Demand Gen Best Practices - Bidding Strategy.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 102,
+    "document_id": "b595ca437a9e1512d85fbaa9c36fedb9",
+    "file_name": "What is Audience Spotlight and how does it help marketers.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/What is Audience Spotlight and how does it help marketers.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 103,
+    "document_id": "b65358618a13db1f7e7a945f26f174a6",
+    "file_name": "How Google's Ads Platforms Preparing for 3PCD.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/How Google's Ads Platforms Preparing for 3PCD.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 104,
+    "document_id": "b78784c8fc2e05c0b9fa05b0b53499b0",
+    "file_name": "Google Video Partners.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Google Video Partners.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 105,
+    "document_id": "b7c17714e14c32fa28242aa3f0ff9adb",
+    "file_name": "Gen AI for Marketing.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Gen AI for Marketing.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 106,
+    "document_id": "baeeea91544f0f8a56ed9d6939bd99db",
+    "file_name": "Implementation guide for enhanced conversions for leads.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Implementation guide for enhanced conversions for leads.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 107,
+    "document_id": "bc750caff1894f7a83fbbf3e99f02c03",
+    "file_name": "Making YT More Measurable - Geo Unlock, YT Shorts & CTV.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Making YT More Measurable - Geo Unlock, YT Shorts & CTV.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 108,
+    "document_id": "bdebc553cbe7b79a949b214f7875f4a0",
+    "file_name": "Case Study - Swiggy + Zee.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Case Study - Swiggy + Zee.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 109,
+    "document_id": "bf2425b39fa37850af1516ae9331f123",
+    "file_name": "Measuring Metrics That Matter Part - 2.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Measuring Metrics That Matter Part - 2.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 110,
+    "document_id": "bfc5970014063faa3ecbf0df6041a923",
+    "file_name": "App best practices.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/test/App best practices.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 111,
+    "document_id": "c08a04a2c245ff305a33ace64c146914",
+    "file_name": "Video Reach Campaigns.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Video Reach Campaigns.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 112,
+    "document_id": "c13008e09cc59382ad8b17636a33264b",
+    "file_name": "Module II_ Optimized Targeting.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Module II_ Optimized Targeting.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 113,
+    "document_id": "c186ab1c8fb20f33e9419d98cbfb56af",
+    "file_name": "What's New in Demand Gen Campaigns_.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/What's New in Demand Gen Campaigns_.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 114,
+    "document_id": "c1e10bb9bd8b7f787a4cc9fe12324006",
+    "file_name": "Video Action Campaigns.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Video Action Campaigns.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 115,
+    "document_id": "c2740e11a295370fdfc9344f5cb300c8",
+    "file_name": "Tech Solution_ Data Integration.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Tech Solution_ Data Integration.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 116,
+    "document_id": "c30ff39334e562f2f94525997fce5bb0",
+    "file_name": "Audience Activation.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Audience Activation.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 117,
+    "document_id": "c8668eedb182097e29bd7c0f6d835a1a",
+    "file_name": "Why Enhanced Conversions_.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Why Enhanced Conversions_.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 118,
+    "document_id": "c91a072d9f36b5a3441eb242f4bd3a80",
+    "file_name": "Customer Match Automation with EC & Lead Form.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Customer Match Automation with EC & Lead Form.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 119,
+    "document_id": "c96aa15470e145188d3d35eb96fc11d8",
+    "file_name": "Measuring Metrics That Matter Part - 1.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Measuring Metrics That Matter Part - 1.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 120,
+    "document_id": "ca0cbb93963fee8086a8458624b0b5fd",
+    "file_name": "Brandformance-How this solution works_.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Brandformance-How this solution works_.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 121,
+    "document_id": "cb489e3b81307ac0fa0bb6c72ddf44d5",
+    "file_name": "DV360 Frequency Management Settings for Media Consolidation Value Quantification.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/DV360 Frequency Management Settings for Media Consolidation Value Quantification.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 122,
+    "document_id": "cd3b04f7279b456488e873097e3392da",
+    "file_name": "Demand Gen Best Practices - Conversion Health.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Demand Gen Best Practices - Conversion Health.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 123,
+    "document_id": "ce1c5b0917c946ecf101e9a62f74116b",
+    "file_name": "Media Use Case_ GA4 Demo with Use Cases.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Media Use Case_ GA4 Demo with Use Cases.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 124,
+    "document_id": "cf5306897c5ef13e9bcd8a034963a2f6",
+    "file_name": "Module II_ Offline Measurement.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Module II_ Offline Measurement.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 125,
+    "document_id": "d21dbcb4a172ef835b1c2040f9250f5a",
+    "file_name": "Use Cases of ADH.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Use Cases of ADH.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 126,
+    "document_id": "d479aff476e18ff3f63778c2fb758b06",
+    "file_name": "Intro to ADH-M.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Intro to ADH-M.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 127,
+    "document_id": "d611c55191981dd1f6ec7823665d9288",
+    "file_name": "Media Use Case_ GA4 Data Driven attribution.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Media Use Case_ GA4 Data Driven attribution.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 128,
+    "document_id": "d6b25ae847248f89385d85d3233cf5d2",
+    "file_name": "Centralized Inventory Management & Use Cases.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Centralized Inventory Management & Use Cases.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 129,
+    "document_id": "dda09446afcf2993f840ddd6d2a43d36",
+    "file_name": "Google tag implementation for enhanced conversions for web.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Google tag implementation for enhanced conversions for web.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 130,
+    "document_id": "ddf374246e244907e26bab54ed919fd3",
+    "file_name": "Reach Planning.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Reach Planning.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 131,
+    "document_id": "deac507e961607e16432e4ff69647603",
+    "file_name": "SDK Implementation With Firebase on Android.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/SDK Implementation With Firebase on Android.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 132,
+    "document_id": "df58c4c991b92f036d973234e831caa4",
+    "file_name": "Demand Gen Best Practices - Creatives.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Demand Gen Best Practices - Creatives.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 133,
+    "document_id": "e018982a03f90f5507e17d97591fe9f3",
+    "file_name": "How do we track Enhanced Conversions adoption_.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/How do we track Enhanced Conversions adoption_.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 134,
+    "document_id": "e114369fb38c890d034d96dc455b4d11",
+    "file_name": "Bumpers & Trim Video.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Bumpers & Trim Video.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 135,
+    "document_id": "e2429b551920ef23baaf8055470d7dc4",
+    "file_name": "Revolutionizing The Offline Business With Brand Campaigns.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Revolutionizing The Offline Business With Brand Campaigns.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 136,
+    "document_id": "e2d5f34a0ac606469395322e6852947c",
+    "file_name": "Performance Max.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Performance Max.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 137,
+    "document_id": "e433410e22dcfe3db265cc69a7eb1f97",
+    "file_name": "Demand Gen Best Practices - Audiences.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Demand Gen Best Practices - Audiences.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 138,
+    "document_id": "e68843dbad7705bfb12c9bae72a97a81",
+    "file_name": "What is Brandformance and how does it help marketers.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/What is Brandformance and how does it help marketers.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 139,
+    "document_id": "e9af59ceb2dcdd7ccbdb9d10f7b73c18",
+    "file_name": "Product_ Connecting a Google Analytics 4 Property to an existing UA Property.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Product_ Connecting a Google Analytics 4 Property to an existing UA Property.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 140,
+    "document_id": "ea0cefd33f03d4ebcd16749307004c6b",
+    "file_name": "Lift Measurement.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Lift Measurement.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 141,
+    "document_id": "ead423ea5a5dafd7d33051cbf598a8fa",
+    "file_name": "Product_ Reports and UI Tour in Google Analytics 4.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Product_ Reports and UI Tour in Google Analytics 4.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 142,
+    "document_id": "f127ac979ffd213fd75ae85cfcee3a6e",
+    "file_name": "Using 1P data in ADH-M.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Using 1P data in ADH-M.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 143,
+    "document_id": "f162e8aa887bf1c66b92e61c554fb3f9",
+    "file_name": "YouTube Creator Value Proposition Playbook.pdf",
+    "gcs_uri": "gs://gemini-training-bucket-ads/YouTube Creator Value Proposition Playbook.pdf",
+    "mime_type": "application/pdf"
+  },
+  {
+    "index": 144,
+    "document_id": "f2ac82f7f4caecd03666c342a2d3f3ec",
+    "file_name": "Media Use Case_ Introduction to GA4 Audience Builder.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Media Use Case_ Introduction to GA4 Audience Builder.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 145,
+    "document_id": "f2fa6614fd1d5f0fd206581c2b06a259",
+    "file_name": "Event Implementation using GA4F.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Event Implementation using GA4F.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 146,
+    "document_id": "f2fdc97af07eea4f1463c7313b7de171",
+    "file_name": "Media Use Case_ Step by Step Process to Migrate Bidding to GA4 in DV360.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Media Use Case_ Step by Step Process to Migrate Bidding to GA4 in DV360.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 147,
+    "document_id": "f451664644a2bf99be3a07a8516ec80f",
+    "file_name": "Shorts AI Video Opportunity.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Shorts AI Video Opportunity.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 148,
+    "document_id": "f4b425cf935bfe72b2b1e75d24ce1122",
+    "file_name": "Enhanced Conversions for Leads.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Enhanced Conversions for Leads.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 149,
+    "document_id": "f975b98954aba6a7cc7a09adc5375588",
+    "file_name": "YouTube Select.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/YouTube Select.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 150,
+    "document_id": "fd858217ad47fb2b4e0eceaca73428dd",
+    "file_name": "Insights Finder_ Introduction & Demonstration.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/Insights Finder_ Introduction & Demonstration.txt",
+    "mime_type": "text/plain"
+  },
+  {
+    "index": 151,
+    "document_id": "ffd9d5cb93447b79b9d35bea7ec0a6b0",
+    "file_name": "App best practices.txt",
+    "gcs_uri": "gs://gemini-training-bucket-ads/App best practices.txt",
+    "mime_type": "text/plain"
+  }
+]
